@@ -1,3 +1,11 @@
+## v0.9.0 (2026-12-01)
+
+### Breaking Changes
+- [#41](https://github.com/kufu/activerecord-tenant-level-security/pull/41): Drop support for Rails 8.0 and PostgreSQL 14. Add support for PostgreSQL 19
+
+### Enhancements
+- [#40](https://github.com/kufu/activerecord-tenant-level-security/pull/40): Allow opting out of switching the session per database
+
 ## v0.8.0 (2026-09-07)
 
 ### Breaking Changes
